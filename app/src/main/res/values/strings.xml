@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ನಲ್ಲ ನುಡಿ</string>
+    <string name="search_hint">Search in English or ಕನ್ನಡ…</string>
+    <string name="word_of_day">ಇಂದಿನ ಪದ</string>
+    <string name="my_list">ನನ್ನ ಪಟ್ಟಿ</string>
+    <string name="flashcard">ಫ್ಲ್ಯಾಶ್‌ಕಾರ್ಡ್</string>
+    <string name="speak">ಉಚ್ಚರಿಸಿ</string>
+    <string name="save">ಉಳಿಸಿ</string>
+    <string name="example_prefix">ಉದಾಹರಣೆ: </string>
+    <string name="no_terms_saved">ಯಾವುದೇ ಪದ ಉಳಿಸಿಲ್ಲ</string>
+    <string name="tap_to_flip">ಕಾರ್ಡ್ ಮೇಲೆ ಒತ್ತಿ ತಿರುಗಿಸಿ</string>
+</resources>
